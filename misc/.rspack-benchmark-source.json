@@ -1,0 +1,6 @@
+{
+  "source": "https://github.com/hardfist/rspack-bench-repo/tree/main/cases/all",
+  "entry": "src/index.js",
+  "excluded": ["rome", "threejs"],
+  "reason": "Covers a mixed dependency graph from the upstream all benchmark without the Rome TypeScript sources or duplicated Three.js inputs."
+}
